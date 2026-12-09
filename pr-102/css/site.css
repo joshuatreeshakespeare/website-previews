@@ -1213,3 +1213,16 @@ img {
     text-align: center;
   }
 }
+
+@media print {
+  .site-menu,
+  .banner,
+  .carousel-controls,
+  .mail-form {
+    display: none;
+  }
+
+  a[href^="http"]::after {
+    content: " (" attr(href) ")";
+  }
+}
